@@ -1,63 +1,70 @@
 
-<h1 align="center">Lucas Haag</h1>
+<h1 align="center">Lucas Haag Saraiva</h1>
 
 <p align="center">
-  Software Development • Game Modding • System Optimization
+  Technology • Software • Innovation
 </p>
 
 <p align="center">
-  Building, learning and engineering better solutions.
+  Continuous learning and practical development.
 </p>
 
 ---
 
-### About me
+## About Me
 
-I'm a technology enthusiast transitioning into software
-development, with an interest in performance optimization,
-software engineering and game modding.
+I'm a technology enthusiast with an interest in information
+technology, software development, computer hardware
+and system optimization.
 
-Currently developing personal projects while improving my
-technical knowledge and practical development skills.
+Currently expanding my technical knowledge through
+personal projects, practical experimentation and
+continuous learning.
 
-### Technologies & Tools
+## Areas of Interest
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Gradle](https://img.shields.io/badge/Gradle-02303A?style=for-the-badge&logo=gradle&logoColor=white)
+- Information Technology
+- Software Development
+- Computer Hardware
+- System Optimization
+- Automation
+- Game Modding
+- Software Performance
+
+## Technologies & Tools
+
+![Windows](https://img.shields.io/badge/Windows-0078D4?style=for-the-badge&logo=windows&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white)
 ![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ_IDEA-000000?style=for-the-badge&logo=intellijidea&logoColor=white)
-![Windows](https://img.shields.io/badge/Windows-0078D4?style=for-the-badge&logo=windows&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 
-### Current Projects
+## Current Project
 
-#### INDUSTRAVIUM
+### INDUSTRAVIUM
 
 A modular industrial technology mod for Minecraft,
-focused on engineering, automation, energy systems,
+focused on engineering, energy systems, automation,
 compatibility and performance.
 
-Status: Early development
+**Status:** Early development
 
-#### VYRTANE
+## Currently Learning
 
-A Windows optimization and analysis software project,
-focused on gaming performance, system responsiveness
-and evidence-based improvements.
+- Programming fundamentals
+- Software engineering
+- Version control
+- Software architecture
+- Development workflows
+- Performance optimization
 
-Status: Planning and development
+## Connect with me
 
-### Currently Learning
-
-- Java and software architecture
-- Minecraft mod development with NeoForge
-- Performance engineering
-- Git and development workflows
-- Software testing and documentation
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/lucas-h-saraiva/)
 
 ---
 
 <p align="center">
-  Quality over quantity. Progress over perfection.
+  Learn. Build. Improve.
 </p>
